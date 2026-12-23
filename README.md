@@ -1,14 +1,14 @@
 
-# UAE-Marketing-Campaign-Analysis
+# 📊 UAE-Marketing-Campaign-Analysis
 
 Analysing which marketing campaign is providing highest ROI and suitable for future investment 
 
-## Project Overview
+## 🎯 Project Overview
 
 In this project we are comparing different campaigns to identify which campaign delivers the highest ROI and is most suitable for future investment in the current UAE market scenario. 
-we evaluate campaign performance by comparing ROI, Cost Per CLick (CPC) and targeted audience across major UAE channels. 
+We evaluate campaign performance by comparing ROI, Cost Per CLick (CPC) and targeted audience across major UAE channels. 
 
-## Project Structure 
+## 📁 Project Structure 
 ```
 --data/
 --images/
@@ -17,16 +17,16 @@ we evaluate campaign performance by comparing ROI, Cost Per CLick (CPC) and targ
 --README.md
 ```
 
-## How to run Instructions 
+## ⚙️ How to run Instructions 
 
 1. cloning repository
 `git clone https://github.com/umarkhan-hub/UAE-Marketing-Campaign-Analysis.git`
 2. install required Python libraries (pandas,numpy,seaborn)
-`pip install pandas numpy matplot seaborn`
+`pip install pandas numpy matplotlib seaborn`
 3. execute the script 
 `python src/analysis.py`
 
-## Key Analysis and visuals 
+## 📈 Key Analysis and visuals 
 
 ### 1. Conversion by Campaign type
 ![Conversion by Campaign Type](images/conversion_by_campaign_type.png)
@@ -34,9 +34,9 @@ we evaluate campaign performance by comparing ROI, Cost Per CLick (CPC) and targ
 
 ### 2.  Conversion by Age group and Campaign type
 ![Conversion by Age and Campaign Type](images/conversion_by_age_and_campaign.png)
-* **Insight:** Comparing different campaign strategies across people of different age group to identify which campaign is suitable for which group of people for us to target suitable audience using specific camapign type to generate higher conversion.
+* **Insight:** Comparing different campaign strategies across people of different age group to identify which campaign is suitable for which group of people for us to target suitable audience using specific campaign type to generate higher conversion.
 
-## Key code snips
+## 💻 Key code snips
 
 ```python
 ## converting income and spend into AED  
@@ -57,11 +57,11 @@ campaign_chart= df.groupby('CampaignType')['Conversion Percentage'].mean().round
 bar= plt.bar(campaign_chart.index,campaign_chart.values,edgecolor='black')
 ```
 
-## Conclusion
+## 💡 Conclusion
 
 Analysis of 8,000 marketing campaigns shows that **average conversion percentages are consistent across campaign types**, ranging from **10.32% (Retention)** to **10.51% (Consideration)**, with **Conversion (10.49%)** and **Awareness (10.44%)** performing nearly identically. Because top-level conversion rates vary by less than **0.20%** across objectives, optimizing future UAE marketing budgets requires looking deeper at **demographic alignment across age groups (`18–25` to `56+`)** and **acquisition cost efficiency (`CPC in AED`)** rather than relying solely on campaign type.
 
-## Future Scope 
+## 🚀 Future Scope 
 
 * Integrate live campaign performance feeds from Meta Ads and Google Ads APIs for automated tracking.
-* Build an Power BI dashboard to monitor monthly conversion rates and CPC (AED) trends across Dubai, Abu Dhabi, and Sharjah.
+* Build a Power BI dashboard to monitor monthly conversion rates and CPC (AED) trends across Dubai, Abu Dhabi, and Sharjah.
